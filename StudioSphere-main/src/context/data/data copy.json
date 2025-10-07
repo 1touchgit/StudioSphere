@@ -1,0 +1,86 @@
+{
+  "studios": [
+    {
+      "name": "Mr Mix and Master",
+      "website": "https://mrmixandmaster.com/",
+      "phone": "904-237-3190",
+      "city": "Miami",
+      "email": "vinny@mrmixandmaster.com",
+      "address": "3470 E Coast Ave Unit 2304, Miami, FL 33137",
+      "bio": "Mr Mix and Master offers radio-ready quality mixing and mastering services at the world’s most affordable rates. Our multi-platinum mix and master audio engineer Vinny DeLeon will take your music to the next level guaranteed.",
+      "n_rooms": "4",
+      "rooms": [
+        {
+          "room_name": "Presidential Suite",
+          "room_details": "Imagine a recording studio that can seat 10 people comfortably with awesome, sharp design and lighting by Bentley Mains to set the mood. It’s large enough to move around comfortably and features all the gear you’ve always dreamed of using. It contains an isolated vocal booth for the crisp capture of vocals and other sounds.",
+          "room_price": "$125 per hour",
+          "room_capacity": "Space for up to 10 people.",
+          "room_console": "Audient ASP8024 Heritage Edition",
+          "room_monitors": "",
+          "room_microphones": "Sony C800G Tube Microphone",
+          "room_outboardGear": "",
+          "room_plugins": "",
+          "room_instruments": "",
+          "equipements": [
+            "Neve 1073DPA",
+            "Tube-Tech CL 1B",
+            "Audio Technica ATH-M50x headphones",
+            "Focal Twin6 Be",
+            "Dual 18″ low mids, dual 7″ mids, 1″ horn and dual 18″ subwoofers powered by the Powersoft T604",
+            "Universal Audio Apollo x16"
+          ],
+          "equipement_link": "https://mrmixandmaster.com/miami-recording-studio/",
+          "promotional_info": "https://mrmixandmaster.com//#:~:text=51-,CELEBRITY%20CLIENTS,-MIXING%20AND%20MASTERING",
+          "package": "",
+          "others": ""
+        },
+        {
+          "room_name": "Master Suite",
+          "room_details": "The Master Suite at the House of Hits gives artists another option for high-end recording with plenty of space to bring the whole crew. With an awesome curved design scheme and space for up to 10 people, you can lay down all the vocals or instruments you need for your track. And the best part is that it’s all recorded on some of the best studio gear in the business.",
+          "room_price": "$125 per hour",
+          "room_capacity": "Space for up to 10 people.",
+          "room_console": "Audient ASP8024 Heritage Edition",
+          "room_monitors": "",
+          "room_microphones": "Manley Reference Cardioid Tube Microphone",
+          "room_outboardGear": "",
+          "room_plugins": "",
+          "room_instruments": "",
+          "equipements": [
+            "Manley Reference Cardioid Tube Microphone",
+            "Manley Reference Cardioid Tube Microphone",
+            "Universal Audio Apollo x16",
+            "Avalon Designs VT737",
+            "Warm Audio WA2A",
+            "Focusrite 2",
+            "Focusrite 3",
+            "Focal Twin6 Be",
+            "Dual 18″ low mids, dual 7″ mids, 1″ horn and dual 18″ subwoofers powered by the Powersoft T604"
+          ],
+          "equipement_link": "https://mrmixandmaster.com/miami-recording-studio/",
+          "promotional_info": "https://mrmixandmaster.com//#:~:text=51-,CELEBRITY%20CLIENTS,-MIXING%20AND%20MASTERING",
+          "package": "",
+          "others": ""
+        }
+      ],
+      "image": "https://s3-media0.fl.yelpcdn.com/bphoto/hQ615F0yjN2b37BMg3JKlQ/348s.jpg",
+      "features": ["Recording", "Production"]
+    }
+  ],
+  "equipements": {
+    "Studio & Recording": {
+      "Recording": {
+        "Preamps & Channel Strips": [
+          "Neve 1073DPA",
+          "Tube-Tech CL 1B",
+          "Neve 1073LB in Rupert Neve Designs R6",
+          "Warm Audio WA-2A"
+        ]
+      },
+      "Headphones": [
+        "Audio Technica ATH-M50x headphones",
+        "Neumann NDH20",
+        "Sony MDR-7506 (x3)"
+      ]
+    }
+  }
+}

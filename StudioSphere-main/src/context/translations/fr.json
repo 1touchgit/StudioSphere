@@ -1,0 +1,16 @@
+{
+  "menu": {
+    "home": "Accueil",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+
+  "welcome": "Bienvenue !",
+  "send": "Envoyer",
+
+  "about_headline": "Je crée l'intelligence artificielle la plus réaliste.",
+
+  "testimonials": "Témoignages",
+
+  "view_details": "Voir Details"
+}

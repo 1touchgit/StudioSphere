@@ -1,0 +1,16 @@
+{
+  "menu": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact"
+  },
+
+  "welcome": "Welcome !",
+  "send": "Send",
+
+  "about_headline": "I create The Most Realistic Artificial Intelligence.",
+
+  "testimonials": "Testimonials",
+
+  "view_details": "View Details"
+}
